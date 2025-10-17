@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoSPI RAG Command Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css" integrity="sha512-mIs9kKbaw6JutVRFHGc6OtBceKq2bvHePY1US5DHaApksXL7T4UWbhegQ8LMgeGDEaf3xxvsiiIwyPRdqYCdeQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      /* Customizations for PrismJS to fit the UI */
+      pre[class*="language-"] {
+        margin: 0;
+        border-radius: 0;
+        background: transparent; /* Let the parent container control the background */
+        font-size: 0.9rem;
+      }
+      .token.comment, .token.prolog, .token.doctype, .token.cdata {
+        color: #8d97a9;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-900 text-gray-100 font-sans">
+    <div id="root"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js" integrity="sha512-9khQRAUBomGSAkaFFbfcONPXGZxTesGicUoDTs0AczCiaTsWqmeDzGrkQl8G5iPPSC6oT12e7jpL/1XyLwUJ7Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js" integrity="sha512-SkmBfuA2hqjzEVpbaAZrrsFILURrANodSoHDadS2MfD0wnHULLAgafJoAWfWVLW8G_rhwq7Gr0EJr0mdCF4VRg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
